@@ -1,20 +1,30 @@
 .products-container {
-  width: 80%;
-  margin: auto;
+    width: 80%;
+    margin: auto;
+}
+
+.project-cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.product-heading {
+    font-size: small;
 }
 
 .product-card {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  padding: 12px;
-  margin-bottom: 12px;
-  border: 1px solid #ddd;
-  border-radius: 6px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
 }
 
 .product-card img {
-  width: 80px;
-  height: 80px;
-  object-fit: cover;
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
 }
